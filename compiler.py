@@ -135,7 +135,7 @@ while ip < len(program):
         out.write(f"\tJMP EXIT_LABEL\n")
 
 out.write(f"EXIT_LABEL:\n")
-out.write(f"\txOV rax, rax\n")
+out.write(f"\tXOR rax, rax\n")
 out.write(f"\tCALL ExitProcess\n")
 
 
